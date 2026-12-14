@@ -1,6 +1,6 @@
 # PINN: Physics-Informed Neural Networks
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Yukiii0517/PINN/blob/main/PINN.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Yukiii0517/pinn-project/blob/main/PINN.ipynb)
 
 An independent research project on **physics-informed neural networks (PINNs)**, following Ben Moseley's workshop *How to Design Scalable Physics-Informed Neural Networks* (CWI Amsterdam, 2025).
 
@@ -16,7 +16,7 @@ The test problem is the **damped harmonic oscillator** (a mass on a spring with 
 ## Files
 
 ```
-PINN/
+pinn-project/
 ├── PINN.ipynb   # Notebook with all the code, explanations and plots
 └── README.md
 ```
